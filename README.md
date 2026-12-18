@@ -78,7 +78,7 @@ A 3D-printed, Arduino-controlled pen plotter that turns a digital design into a 
 ## Team
 
 - Jana Alsuhaibani – [@janaabdulrhman5-cyber](https://github.com/janaabdulrhman5-cyber)
-- Jana Algani – [@janaalqani](https://github.com/janaalqani)
+- Jana Alqani – [@janaalqani](https://github.com/janaalqani)
 - Medad Alhusayani – [@Medadalhusayani](https://github.com/Medadalhusayani)
 
 **Instructor:** Prof. Sobia Baig

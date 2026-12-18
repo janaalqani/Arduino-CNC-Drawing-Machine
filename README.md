@@ -13,7 +13,7 @@ A 3D-printed, Arduino-controlled pen plotter that turns a digital design into a 
 
 ## Circuit
 
-![Wiring diagram](circuit/wiring-diagram.png)
+![Wiring diagram](circuit/IMG_5805.png)
 
 | Component | Function |
 |---|---|

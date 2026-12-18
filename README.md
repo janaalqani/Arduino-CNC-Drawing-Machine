@@ -28,6 +28,7 @@ A 3D-printed, Arduino-controlled pen plotter that turns a digital design into a 
 **Drawing area:** about 25 × 30 cm
 
 📄 Full explanation of the circuit: [CNC Electrical Explanation.pdf](docs/CNC%20Electrical%20Explanation.pdf)
+
 📊 Presentation: [Arduino CNC Drawing Machine (PDF)](docs/Arduino%20CNC%20Drawing%20Machine%28ppt%29.pdf)
 
 ## Photos
@@ -56,3 +57,8 @@ A 3D-printed, Arduino-controlled pen plotter that turns a digital design into a 
 ## Credits
 
 Based on the open-source [CNC Drawing Machine by DIY Machines](https://github.com/DIY-Machines/CNC-DrawingMachine). 3D-printable parts are available on the [DIY Machines website](https://www.diymachines.co.uk/arduino-cnc-drawing-machine).
+
+## Demo Video
+
+https://github.com/user-attachments/assets/111cb66d-91c4-4fce-8f52-a7323c4ec978
+
